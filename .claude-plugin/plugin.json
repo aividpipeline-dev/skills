@@ -1,0 +1,27 @@
+{
+  "name": "aividpipeline",
+  "displayName": "AIVidPipeline Video Engineering",
+  "version": "1.0.0",
+  "description": "Compare 2026 AI video API batch costs, retrieve exact 1080x1920 TikTok/Reels/Shorts safe-zone margins, and generate FFmpeg & Remotion CLI render commands.",
+  "author": {
+    "name": "AIVidPipeline",
+    "url": "https://aividpipeline.com"
+  },
+  "homepage": "https://aividpipeline.com/tools",
+  "repository": "https://github.com/aividpipeline-dev/skills",
+  "license": "MIT",
+  "keywords": [
+    "ai-video",
+    "remotion",
+    "ffmpeg",
+    "tiktok",
+    "reels",
+    "youtube-shorts",
+    "veo",
+    "kling",
+    "seedance"
+  ],
+  "icon": "./logo.png",
+  "privacyPolicyUrl": "https://aividpipeline.com/privacy-policy",
+  "termsOfServiceUrl": "https://aividpipeline.com/terms-of-service"
+}
