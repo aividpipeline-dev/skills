@@ -1,0 +1,10 @@
+{
+  "name": "aividpipeline",
+  "version": "1.0.0",
+  "description": "Compare 2026 AI video API batch costs, retrieve exact 1080x1920 TikTok/Reels/Shorts safe-zone margins, and generate FFmpeg & Remotion CLI render commands.",
+  "mcpServers": {
+    "aividpipeline": {
+      "httpUrl": "https://aividpipeline.com/api/mcp"
+    }
+  }
+}
