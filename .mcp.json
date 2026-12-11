@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aividpipeline": {
+      "type": "http",
+      "url": "https://aividpipeline.com/api/mcp"
+    }
+  }
+}
